@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="controls">
+        <input type="datetime-local" id="time" name="time" value="2025-01-01 00:00"/>
+        <input type="button" id="submit" name="submit" value="Calculate"/>
+        <div id="sim-controls">
+            <input type="number" id="simStep" value="1" min="0.1" step="0.1" style="width: 70px;"/>
+            <input type="button" id="simBtn" value="Start"/>
+        </div>
+    </div>
+
+    <div id="solar-system">
+        <img src="img/Sun_in_February_(transparent).png" id="Sol">
+    </div>
+    <input type="range" min="1" max="10" value="5" class="slider" id="Zoom"/>
+
+    <button id="spreadsheetBtn">☰ Events</button>
+
+    <script src="js/planet.js"></script>
+    <script src="js/spreadsheet.js"></script>
+</body>
+</html>

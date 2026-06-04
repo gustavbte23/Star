@@ -1,0 +1,189 @@
+#solar-system {
+    position: relative;
+    width: 1200px;
+    height: 800px;
+    margin: 0 auto;
+}
+
+#Sol{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-height: 100px;
+    max-width: 100px;
+}
+
+.planet {
+    z-index: 5;
+}
+
+body {
+    background: #000;
+    text-align: center;
+    padding: 20px;
+    overflow: hidden;
+}
+
+input {
+    margin: 10px;
+    padding: 8px;
+    font-size: 16px;
+    z-index: 10;
+}
+
+#Zoom {
+    position: fixed;
+    right: 5%;
+    top: 50%;
+    transform: translate(0% , -50%) rotate(-90deg);
+}
+
+.tooltip {
+    position: absolute;
+    background: #fff;
+    color: #000;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    pointer-events: none;
+    white-space: nowrap;
+    transform: translate(-50%, -110%);
+    z-index: 10;
+    line-height: 1.6;
+}
+
+#controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+
+#sim-controls {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+
+#simBtn {
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+
+#simStep {
+    border-radius: 4px;
+}
+
+#spreadsheetBtn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    border-radius: 6px;
+    padding: 10px 16px;
+    cursor: pointer;
+    font-size: 15px;
+    z-index: 100;
+}
+
+#overlay {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100vw; height: 100vh;
+    background: rgba(0,0,0,0.92);
+    z-index: 200;
+    color: #fff;
+    font-family: monospace;
+    overflow-y: auto;
+}
+
+#overlay-inner {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+#overlay h2 {
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    padding-bottom: 10px;
+}
+
+#overlay-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+#overlay-controls label {
+    font-size: 14px;
+}
+
+#overlay-controls input {
+    width: 80px;
+    background: #1a1a2e;
+    color: #fff;
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 4px;
+    padding: 6px;
+    font-size: 14px;
+}
+
+#overlay-controls button {
+    background: #1a1a2e;
+    color: #fff;
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 4px;
+    padding: 6px 14px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#close-overlay {
+    display: block;
+    margin: 0 auto 20px auto;
+    background: transparent;
+    color: #aaa;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    padding: 6px 16px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#close-overlay:hover { color: #fff; border-color: #fff; }
+
+.event-entry {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 14px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    font-size: 14px;
+    gap: 20px;
+}
+
+.event-entry:hover { background: rgba(255,255,255,0.04); }
+
+.event-date { color: #aad4f5; min-width: 100px; }
+.event-type { color: #f5c842; min-width: 160px; }
+.event-desc { color: #ddd; flex: 1; }
+
+#overlay-loading {
+    text-align: center;
+    padding: 40px;
+    color: #aaa;
+    font-size: 16px;
+}
